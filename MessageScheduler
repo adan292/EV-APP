@@ -1,0 +1,5 @@
+class MessageScheduler {
+    fun programarMensaje(contacto: String, mensaje: String, hora: String) : String {
+        return "Mensaje para $contacto programado a las $hora: $mensaje"
+    }
+}
