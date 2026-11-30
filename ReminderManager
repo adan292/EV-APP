@@ -1,5 +1,0 @@
-class ReminderManager {
-    fun crearRecordatorio(texto: String, hora: String) : String {
-        return "Recordatorio creado: $texto a las $hora"
-    }
-}
