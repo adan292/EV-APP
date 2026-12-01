@@ -1,6 +1,4 @@
-Aquí está ya completo, sin `[Tu Nombre]` ni `[TU-USUARIO]`, listo para copiar y pegar tal cual.
 
-`README.md` - Completo
 🤖 EV - Asistente Inteligente
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
