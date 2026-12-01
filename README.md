@@ -58,7 +58,7 @@ EV-App/
 
 1. Clona el repo:
 ```bash
-git clone https://github.com/sakurajima285/EV-App.git
+git clone https://github.com/adan292/EV-APP.git
 2. Ábrelo en *Android Studio*
 
 3. Dale a *Run ▶️* y listo. EV te hablará sola.
